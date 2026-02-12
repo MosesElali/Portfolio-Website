@@ -34,7 +34,3 @@ export interface BlogPost {
   readTime: string;
   category: string;
 }
-
-export interface BlogPostContent extends BlogPost {
-  content: JSX.Element;
-}
